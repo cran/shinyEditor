@@ -7,11 +7,6 @@
 #'    [character]: The id of the table to be manipulated
 #++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++|
 #' @returns NULL
-# %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%|
-#' @examples
-#' if(interactive()){
-#'     check_output_id("table_id")
-#' }
 #++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++|
 #' @name   check_output_id
 #' @title  Check outputId
@@ -46,9 +41,9 @@ getPackageStatus <- function() {
    description      <- utils::packageDescription(name)
    version          <- description$Version
    date             <- description$Date
-   ace_yaml_file    <- system.file("./inst/htmlwidgets/aceEditor.yaml", package = name)
+   ace_yaml_file    <- system.file("htmlwidgets/aceEditor.yaml", package = name)
    ace_version      <- yaml::yaml.load_file(ace_yaml_file)$dependencies[[1]]$version
-   monaco_yaml_file <- system.file("./inst/htmlwidgets/monacoEditor.yaml", package = name)
+   monaco_yaml_file <- system.file("htmlwidgets/monacoEditor.yaml", package = name)
    monaco_version   <- yaml::yaml.load_file(monaco_yaml_file)$dependencies[[1]]$version
    return(
       list(

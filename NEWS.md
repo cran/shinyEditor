@@ -1,7 +1,5 @@
-## shinyEditor - 0.2.0
-
--   Add two new functions named "`createMonacoDiffView`" and "`removeMonacoDiffView`" for monaco editor
--   Add example "06-monaco_diff" for above two new functions
+## shinyEditor - 1.0.0
+-   Fix function shinyEditor::getPackageStatus()
 
 ## shinyEditor - 0.1.0
 

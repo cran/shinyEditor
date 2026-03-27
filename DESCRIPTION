@@ -1,8 +1,8 @@
 Package: shinyEditor
 Type: Package
 Title: 'Ace' and 'Monaco' Editors Bindings for 'shiny' Application
-Version: 0.1.0
-Date: 2026-02-05
+Version: 1.0.0
+Date: 2026-03-27
 Authors@R: c(person("zearoby", email = "949386232@qq.com", role = c("aut", "cre")))
 Maintainer: zearoby <949386232@qq.com>
 Description: 'Ace' and 'Monaco' editor bindings to enable a rich text widget
@@ -19,7 +19,7 @@ Imports: htmlwidgets, jsonlite, memoise, shinyjs, shiny, systemfonts,
 Suggests: devtools, testthat
 Config/testthat/edition: 3
 NeedsCompilation: no
-Packaged: 2026-02-05 01:51:51 UTC; admin
+Packaged: 2026-03-27 08:29:47 UTC; admin
 Author: zearoby [aut, cre]
 Repository: CRAN
-Date/Publication: 2026-02-08 17:00:03 UTC
+Date/Publication: 2026-03-27 16:00:03 UTC
